@@ -1,0 +1,10 @@
+BATALHA NAVAL (Java Swing)
+
+ABRIR NO INTELLIJ: File > Open > escolha a pasta que contem o pom.xml.
+Depois abra src/main/java/org/example/Main.java e execute.
+
+LIMITE DE JOGADAS: Run > Edit Configurations > Program arguments (ex.: 15).
+Sem argumento = 10 jogadas por jogador.
+
+org.example     -> regras de negocio (Main, Jogador, Tabuleiro, Compartimento, Navios)
+org.example.ui  -> parte visual (TelaJogo, Terminal)
