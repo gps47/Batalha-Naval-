@@ -6,7 +6,6 @@ package org.example;
  Classe Principal do jogo Batalha Naval.
 
  @author Gabriel, Cristyan, Maria Luiza Almeida
-
  *******************************************************************************/
 import org.example.ui.TelaJogo;
 
