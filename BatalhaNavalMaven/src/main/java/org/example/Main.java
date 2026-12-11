@@ -5,15 +5,8 @@ package org.example;
 
  Classe Principal do jogo Batalha Naval.
 
- @author Leonardo Silva
+ @author Gabriel, Cristyan, Maria Luiza Almeida
 
- Link com regras principais do jogo:
- https://pt.wikipedia.org/wiki/Batalha_naval_(jogo)
-
- Os tipos básicos de navios são: porta-aviões (cinco quadrados),
- navios-tanque (quatro quadrados),
- contratorpedeiros (três quadrados) e submarinos (dois quadrados).
- Vale notar que os quadrados que compõem um navio devem estar conectados e em fila reta.
  *******************************************************************************/
 import org.example.ui.TelaJogo;
 
