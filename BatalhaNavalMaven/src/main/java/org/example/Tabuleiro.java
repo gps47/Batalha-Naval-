@@ -3,7 +3,6 @@ package org.example;
 /****************************
  Tabuleiro.java
  Descriçao: Classe que representa o tabuleiro do jogo.
- @author: Leonardo Silva
  ****************************/
 public class Tabuleiro {
     private int nLinhas;
