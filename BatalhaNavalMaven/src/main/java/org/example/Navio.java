@@ -3,7 +3,6 @@ package org.example;
 /****************************
  Navio.java
  Descriçao: Classe com as caracteristicas dos navios usados no jogo.
- @author: Leonardo Silva
 
  Class fields:
  - nome: nome do navio
