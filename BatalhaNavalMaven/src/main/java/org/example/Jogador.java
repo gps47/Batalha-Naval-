@@ -3,7 +3,6 @@ package org.example;
 /****************************
  Jogador.java
  Descriçao: Classe que representa um jogador do jogo.
- @author: Leonardo Silva
  ****************************/
 public class Jogador {
     private String nickname;
