@@ -5,7 +5,7 @@ package org.example;
 
  Classe Principal do jogo Batalha Naval.
 
- @author Gabriel, Cristyan, Maria Luiza Almeida
+ @authors Gabriel, Cristyan, Maria Luiza Almeida
  *******************************************************************************/
 import org.example.ui.TelaJogo;
 
@@ -90,8 +90,6 @@ public class Main
         return jogador1.getJogadasFeitas() >= maxJogadas
             && jogador2.getJogadasFeitas() >= maxJogadas;
     }
-
-    /* ---------- CÓDIGO ORIGINAL (sem alterações) ---------- */
 
     /*
      * Objetivo: Distribuir o navio em uma posição do tabuleiro, de forma aleatória.
