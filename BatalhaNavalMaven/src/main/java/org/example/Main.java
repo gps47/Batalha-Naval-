@@ -64,7 +64,7 @@ public class Main
         colocaNavioTabuleiro(new Submarino(TAMANHO_SUBMARINO, 'S'), jogador2.getTabuleiro());
     }
 
-    /* ---------- REGRAS DA JOGADA (ficam aqui, fora da tela) ---------- */
+    /* ---------- REGRAS DA JOGADA  ---------- */
 
     // O atacante atira no tabuleiro do alvo. Retorna true se acertou um navio.
     public static boolean realizaJogada(Jogador atacante, Jogador alvo, int linha, int coluna) {
